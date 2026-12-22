@@ -1,0 +1,11 @@
+{
+  "name": "quiz",
+  "main": "worker.js",
+  "workers_dev": true,
+  "compatibility_date": "2026-12-22",
+  "durable_objects": {
+    "bindings": [{ "name": "QUIZ_ROOMS", "class_name": "QuizRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["QuizRoom"] }],
+  "observability": { "enabled": true }
+}
